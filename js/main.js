@@ -227,7 +227,7 @@
           .catch(function () {
             showStatus(
               "error",
-              'Nie udało się wysłać formularza. Zadzwoń bezpośrednio pod numer <a href="tel:+48608103987">+48 608 103 987</a> lub napisz na <a href="mailto:logopeda@logogaik.pl">logopeda@logogaik.pl</a>.'
+              'Nie udało się wysłać formularza. Zadzwoń bezpośrednio pod numer <a href="tel:+48608103987">+48 608 103 987</a> lub napisz na <a href="mailto:logogaik@gmail.com">logogaik@gmail.com</a>.'
             );
           })
           .finally(function () {
@@ -237,7 +237,7 @@
       }
 
       /* Tryb bezbackendowy (mailto fallback z gotową treścią wiadomości) */
-      var recipient = contactForm.getAttribute("data-recipient") || "logopeda@logogaik.pl";
+      var recipient = contactForm.getAttribute("data-recipient") || "logogaik@gmail.com";
       var subject = "Umówienie wizyty — " + name + " (logogaik.pl)";
       var bodyLines = [
         "Dzień dobry,",
