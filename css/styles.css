@@ -1,6 +1,27 @@
 /* Logo-gaik, wersja 2: plaskie plaszczyzny koloru i motyw drzewek z logo.
    Komentarze celowo bez polskich znakow (plik czysto ASCII). */
 
+@font-face {
+  font-family: "Figtree"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url("../assets/fonts/figtree-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Figtree"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url("../assets/fonts/figtree-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Outfit"; font-style: normal; font-weight: 500 600; font-display: swap;
+  src: url("../assets/fonts/outfit-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Outfit"; font-style: normal; font-weight: 500 600; font-display: swap;
+  src: url("../assets/fonts/outfit-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
   --color-coral: #EC7870;
   --color-mint: #6CC0B0;
@@ -211,6 +232,7 @@ a.top-bar__item:hover { color: var(--ink); text-decoration: underline; }
   border-radius: var(--tile); background: var(--yellow-tint);
 }
 .hero-card__logo { width: min(230px, 70%); height: auto; margin: 8px auto 32px; }
+.hero-card__intro { margin-bottom: 28px; }
 .hero-card__divider { display: none; }
 .hero-card__list { margin-top: auto; }
 .hero-card__row {
@@ -239,7 +261,7 @@ a.top-bar__item:hover { color: var(--ink); text-decoration: underline; }
 .page-kontakt { --page-color: var(--color-mint); }
 .page-hero > .container > * { margin-inline: var(--pad); }
 .breadcrumb { display: flex; gap: 8px; padding-top: var(--pad); margin-bottom: 22px; font-size: 0.98rem; }
-.breadcrumb a { color: var(--ink); }
+.breadcrumb a, .page-hero__lead a { color: var(--ink); } .page-hero:last-child { padding-bottom: clamp(56px, 8vw, 112px); }
 .page-hero__title { max-width: 17ch; margin-bottom: 18px; }
 .page-hero__lead { max-width: 56ch; padding-bottom: calc(var(--pad) + 84px); font-size: 1.15rem; }
 
@@ -437,6 +459,10 @@ textarea.form-control { min-height: 140px; resize: vertical; }
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: 16px; padding: 24px clamp(20px, 3vw, 36px);
 }
+
+.directions { margin-top: clamp(40px, 5vw, 64px); }
+.directions h2 { margin-bottom: 24px; }
+.directions .pillar-card__title { margin-bottom: 10px; }
 
 /* ---------- Wezwanie do kontaktu ---------- */
 
